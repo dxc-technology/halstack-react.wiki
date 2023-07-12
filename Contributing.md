@@ -69,7 +69,7 @@ The following guidelines are meant to help contributors to create and edit conte
 * [Designing components](design.md)
 
 
-## Editing pages
+## Editing pages and reporting issues
 
 ### From our documentation site
 
