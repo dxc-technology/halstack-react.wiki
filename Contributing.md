@@ -135,10 +135,10 @@ To update the content in our documentation site the `catalog.json` file needs to
 Inside the `principles` or `components` array add the following:
 
 ```
- {
-      "key": "overview",
-      "name": "Overview"
-    },
+{
+  "key": "overview",
+  "name": "Overview"
+}
 ```
 
 * **key**: name of the folder placed inside `guidelines/principles` or `guidelines/components`
