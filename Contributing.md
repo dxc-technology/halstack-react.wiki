@@ -11,7 +11,7 @@ You can contribute to the Halstack design system documentation in several ways:
 
 ## Giving feedback
 
-Halstack design system is free to use and contributors help us to make it awesome. To manage the feedback we have different channels depending on the nature of the topic, the following flow will help you to find the correct forum to provide your feedback:
+Halstack Design System is free to use and contributors help us to make it awesome. To manage the feedback we have different channels depending on the nature of the topic, the following flow will help you to find the correct forum to provide your feedback:
 
 
 ![Feedback_flow](https://user-images.githubusercontent.com/44420072/143018131-01a29532-f1ca-4700-af86-0e23a2ce6197.png)
@@ -22,18 +22,16 @@ _Feedback process flow_
 
 The GitHub discussions tab is the best method to provide your opinion about anything we have (or not!) on our design system. Consider using discussions if:
 
-* You want to **share your ideas**
-* There is a **new component or variant** you would like us to have
-* There is a **missing feature** you want to add to an existing component
-* You have **any question** regarding our tools and guidelines
+* You want to **share your ideas**.
+* There is a **new component or variant** you would like us to have.
+* There is a **missing feature** you want to add to an existing component.
+* You have **any question** regarding design principles.
 
-In case is the first time you use discussions, GitHub has an [amazing documentation](https://docs.github.com/en/discussions) available. You can open a discussion or give your opinion about the following topics:
+Whenever any of the above happens to you, feel free to open a new discussion [here](https://github.com/dxc-technology/halstack-react/discussions). We will be pleased to receive your feedback. 
 
-* [Design discussions](https://github.com/dxc-technology/halstack-style-guide/discussions)
-* [React discussions](https://github.com/dxc-technology/halstack-react/discussions)
-* [Angular discussions](https://github.com/dxc-technology/halstack-angular/discussions)
+In case it is the first time you use discussions, GitHub has [amazing documentation](https://docs.github.com/en/discussions) available.
 
-Before submitting any comment please read the [community guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
+Before submitting any comment, please read the [community guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
 
 ### Issues
 
