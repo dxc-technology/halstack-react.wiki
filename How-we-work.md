@@ -1,0 +1,1 @@
+Here we will explain how we work inside the team in order to standardize our processes and help to onboard new people to the team.
