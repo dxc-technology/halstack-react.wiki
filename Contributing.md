@@ -40,10 +40,7 @@ We use GitHub issues as action items for our daily basis work, before opening a 
 * **Avoid duplicates**: Before opening a new issue please always check that the issue has not been already opened.
 * **Use labels**: Labels help us organise the open issues, find a label that suits better to your feature/bug and add it.
 
-If the issue is related to our CDKs please open it in the correct repositories:
-
-* [halstack-angular](https://github.com/dxc-technology/halstack-angular/issues/new/choose)
-* [halstack-react](https://github.com/dxc-technology/halstack-react/issues/new/choose)
+Any issue should be created inside the current repository by following this [link](https://github.com/dxc-technology/halstack-react/issues/new/choose).
 
 #### Bug report
 
@@ -60,6 +57,9 @@ All the enhancements, new components or feature requests are handled via [featur
 * Proposed and accepted features are included by the core maintainers 
 * Any feature can be crafted and submitted to this repo as a [pull request](#pull-requests).
 
+If you have doubts about whether your request is fair or subject to debate, it is best to open a discussion. The team will open the corresponding issue if it turns out to be a legitimate feature.
+
+
 ## Content guidelines
 
 The following guidelines are meant to help contributors to create and edit content from the Halstack design system:
@@ -73,7 +73,10 @@ The following guidelines are meant to help contributors to create and edit conte
 
 ### From our documentation site
 
-At the bottom of every of our [documentation pages](https://developer.dxc.com/design/guidelines/principles/overview), you will find an `edit this page on GitHub` link that will redirect to the `README.md` file.
+At the bottom of every of our [documentation pages](https://developer.dxc.com/design/guidelines/principles/overview), you will find two links:
+
+* `Edit this page on GitHub` link that will redirect to the `README.md` file.
+* `Report an issue on GitHub` link that will redirect to the GitHub action of creating an issue.
 
 
 ### Pull requests
