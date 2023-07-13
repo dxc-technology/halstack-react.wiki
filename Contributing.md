@@ -12,8 +12,7 @@ You can contribute to the Halstack design system documentation in several ways:
 
 Halstack Design System is free to use and contributors help us to make it awesome. To manage the feedback we have different channels depending on the nature of the topic, the following flow will help you to find the correct forum to provide your feedback:
 
-
-![Feedback_flow](https://user-images.githubusercontent.com/44420072/143018131-01a29532-f1ca-4700-af86-0e23a2ce6197.png)
+![contributing](https://github.com/dxc-technology/halstack-react/assets/44321109/9116c9e4-944b-4fcc-b300-e6157526cb61)
 
 _Feedback process flow_
 
