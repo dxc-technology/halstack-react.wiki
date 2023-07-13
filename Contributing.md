@@ -61,7 +61,7 @@ If you have doubts about whether your request is fair or subject to debate, it i
 
 ### From our documentation site
 
-At the bottom of every of our [documentation pages](https://developer.dxc.com/design/guidelines/principles/overview), you will find two links:
+At the bottom of every page in the [Halstack documentation site](https://developer.dxc.com/halstack/), you will find two links:
 
 * `Edit this page on GitHub` link that will redirect to the `README.md` file.
 * `Report an issue on GitHub` link that will redirect to the GitHub action of creating an issue.
