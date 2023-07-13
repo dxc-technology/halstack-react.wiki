@@ -7,7 +7,6 @@ You can contribute to the Halstack design system documentation in several ways:
   * [Issues](#issues)
 * [Content guidelines](#content-guidelines)
 * [Editing pages](#editing-pages)
-* [Creating pages](#creating-pages)
 
 ## Giving feedback
 
