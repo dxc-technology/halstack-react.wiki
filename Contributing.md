@@ -5,7 +5,6 @@ You can contribute to the Halstack design system documentation in several ways:
 * [Giving feedback](#giving-feedback)
   * [Discussions](#discussions)
   * [Issues](#issues)
-* [Content guidelines](#content-guidelines)
 * [Editing pages and reporting issues](#editing-pages-and-reporting-issues)
 
 ## Giving feedback
@@ -56,15 +55,6 @@ All the enhancements, new components or feature requests are handled via [featur
 * Any feature can be crafted and submitted to this repo as a [pull request](#pull-requests).
 
 If you have doubts about whether your request is fair or subject to debate, it is best to open a discussion. The team will open the corresponding issue if it turns out to be a legitimate feature.
-
-
-## Content guidelines
-
-The following guidelines are meant to help contributors to create and edit content from the Halstack design system:
-
-* [Writing content](content.md)
-* [Image usage](images.md)
-* [Designing components](design.md)
 
 
 ## Editing pages and reporting issues
