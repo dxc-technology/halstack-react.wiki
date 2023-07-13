@@ -76,5 +76,4 @@ To update any of our documentation pages you can follow the following procedures
 
 :heavy_exclamation_mark: **Don't forget to check our contribution guidelines before submitting your pull request:**
 
-[DXC Assure Digital Platform contribution guidelines](https://github.com/dxc-technology/halstack-style-guide/blob/3.2.0/CONTRIBUTING.md#contributing-via-github-pull-requests
-).
+[DXC Assure Digital Platform contribution guidelines](https://github.dxc.com/assure/assure-platform/blob/master/CONTRIBUTING.md).
