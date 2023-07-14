@@ -26,7 +26,7 @@ The GitHub discussions tab is the best method to provide your opinion about anyt
 
 Whenever any of the above happens to you, feel free to open a new discussion [here](https://github.com/dxc-technology/halstack-react/discussions). We will be pleased to receive your feedback. 
 
-In case it is the first time you use discussions, GitHub has [amazing documentation](https://docs.github.com/en/discussions) available.
+In case it is the first time you use discussions, GitHub has [amazing documentation](https://docs.github.com/en/discussions){target="_blank"} available.
 
 Before submitting any comment, please read the [community guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
 
