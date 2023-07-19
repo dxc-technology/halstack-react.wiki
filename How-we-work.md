@@ -1,1 +1,8 @@
-Here we will explain how we work inside the team in order to standardize our processes and help to onboard new people to the team.
+## Decision tree
+
+
+## Naming tokens
+
+The token name follows the following structure:
+
+`Interactive status` + `status (disabled/readonly/error)` + `variant` + `element` + `property` + `theme`
