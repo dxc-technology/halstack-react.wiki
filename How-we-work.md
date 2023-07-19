@@ -1,4 +1,4 @@
-## Decision tree
+# Decision tree
 
 
 # Conventions
