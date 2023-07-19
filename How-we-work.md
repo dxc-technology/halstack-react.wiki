@@ -1,8 +1,8 @@
-# Decision tree
+## Decision tree
 
 
-# Conventions
-## Naming tokens
+## Conventions
+### Naming tokens
 
 The token name follows the following structure:
 
