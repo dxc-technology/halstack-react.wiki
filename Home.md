@@ -4,6 +4,6 @@ Halstack is an Open Source Design System built and maintained by DXC Technology 
 For information about basics like how to install the npm package, how to contribute, and usage and development setup of Halstack, see the [README](https://github.com/dxc-technology/halstack-react/blob/master/README.md).
 
 ## `halstack-react` 10.0.0 has been released 🚀 
-For further knowledge about Halstack 10, go and check out our [documentation site](https://developer.dxc.com/halstack/10/overview/releases/).
+You can start using the latest version of Halstack Design System right now, go and check out our [documentation site](https://developer.dxc.com/halstack/10/overview/introduction/).
 
-See the release notes [here](https://github.com/dxc-technology/halstack-react/releases/tag/10.0.0).
+The release notes are available [here](https://developer.dxc.com/halstack/10/overview/releases/#release-notes-10.0.0) and in [GitHub](https://github.com/dxc-technology/halstack-react/releases/tag/10.0.0).
