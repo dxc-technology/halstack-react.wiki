@@ -6,4 +6,4 @@ For information about basics like how to install the npm package, how to contrib
 ## `halstack-react` 10.0.0 has been released 🚀 
 You can start using the latest version of Halstack Design System right now, go and check out our [documentation site](https://developer.dxc.com/halstack/10/overview/introduction/).
 
-The release notes are available [here](https://developer.dxc.com/halstack/10/overview/releases/#release-notes-10.0.0) and in [GitHub](https://github.com/dxc-technology/halstack-react/releases/tag/10.0.0).
+The release notes are available [here](https://developer.dxc.com/halstack/10/overview/releases/#release-notes-10.0.0) and on [GitHub](https://github.com/dxc-technology/halstack-react/releases/tag/10.0.0).
